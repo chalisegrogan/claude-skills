@@ -13,9 +13,9 @@ Claude Code skill for Crusader Kings III modding. Loads conventions, correct syn
 - Achievement compatibility rules
 - Where to find vanilla game files for reference
 
-## Skill file
+## Installing
 
-The active skill file is [`SKILL.md`](./SKILL.md). This is what Claude Code loads.
+Copy [`SKILL.md`](./SKILL.md) into your local skills directory and restart Claude Code. See the [repo README](../README.md) for details on where that directory lives.
 
 ## Repo this skill targets
 
