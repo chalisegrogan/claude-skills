@@ -86,11 +86,7 @@ my_decision = {
         # conditions shown greyed-out with tooltip when not met
     }
 
-    cost = {
-        gold = 0
-        prestige = 0
-        piety = 0
-    }
+    # cost block is optional: omit for free decisions, or specify gold/prestige/piety values
 
     effect = {
         # effects here
@@ -107,7 +103,6 @@ Key rules:
 - Use `desc`, not `title`. The decision name in the UI comes from the localization key matching the decision's ID (e.g. `my_decision:0 "Display Name"`)
 - `is_shown` hides the decision entirely; `is_valid` shows it greyed-out with a tooltip explaining why it's blocked
 - One-time-use gate: apply a modifier in the effect, then check `NOT = { has_character_modifier = that_modifier }` in `is_shown` (no separate flag needed)
-- In debug mode, CK3 forces all decisions visible regardless of `is_shown` -- this is normal, not a bug
 
 ## Common effects (character scope)
 
@@ -196,8 +191,8 @@ A mod that only uses normal scripted effects, decisions, modifiers, and trigger 
 
 ## Debugging
 
-- **Error log:** `~/Documents/Paradox Interactive/Crusader Kings III/logs/error.log` -- check here first when something isn't working
-- In debug mode, all decisions are forced visible regardless of `is_shown` (expected behavior)
+- **Error log:** `~/Documents/Paradox Interactive/Crusader Kings III/logs/error.log`. Check this first when something isn't working.
+- In debug mode, all decisions are forced visible regardless of `is_shown`. This is expected behavior, not a bug.
 
 ## Looking up vanilla effect/trigger names
 
@@ -205,7 +200,7 @@ If unsure whether an effect or trigger exists, check game files at:
 `~/Library/Application Support/Steam/steamapps/common/Crusader Kings III/game/`
 
 Key subdirectories:
-- `common/decisions/` -- vanilla decision examples
-- `common/character_modifiers/` -- valid modifier fields
-- `common/scripted_triggers/` -- vanilla triggers to reference or override
-- `localization/english/` -- vanilla localization key patterns
+- `common/decisions/`: vanilla decision examples
+- `common/character_modifiers/`: valid modifier fields
+- `common/scripted_triggers/`: vanilla triggers to reference or override
+- `localization/english/`: vanilla localization key patterns

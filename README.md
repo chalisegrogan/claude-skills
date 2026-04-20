@@ -10,11 +10,7 @@ For more on how skills work, see the [Claude Code documentation](https://docs.an
 
 ## Installing a skill
 
-1. Copy the skill's `SKILL.md` into your Claude Code skills directory:
-   ```
-   ~/.claude/skills/<skill-name>/SKILL.md
-   ```
-2. Restart Claude Code. The skill will appear in your available skills list.
+Skills are managed through the Claude Code skills plugin. To install a skill from this repo, copy the skill's `SKILL.md` into your local skills directory and restart Claude Code. The exact path depends on your Claude Code setup. Check the skills plugin settings or the [Claude Code documentation](https://docs.anthropic.com/en/docs/claude-code) for the correct location on your machine.
 
 ## Skills in this repo
 
