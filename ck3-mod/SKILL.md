@@ -82,12 +82,6 @@ my_decision = {
         NOT = { has_character_modifier = my_modifier }
     }
 
-    is_valid = {
-        # conditions shown greyed-out with tooltip when not met
-    }
-
-    # cost block is optional: omit for free decisions, or specify gold/prestige/piety values
-
     effect = {
         # effects here
     }
@@ -102,6 +96,7 @@ Key rules:
 - `picture` requires block syntax: `picture = { reference = "path.dds" }` (plain string form does NOT work)
 - Use `desc`, not `title`. The decision name in the UI comes from the localization key matching the decision's ID (e.g. `my_decision:0 "Display Name"`)
 - `is_shown` hides the decision entirely; `is_valid` shows it greyed-out with a tooltip explaining why it's blocked
+- `cost` block is optional: omit for free decisions, or add `gold`, `prestige`, and/or `piety` fields
 - One-time-use gate: apply a modifier in the effect, then check `NOT = { has_character_modifier = that_modifier }` in `is_shown` (no separate flag needed)
 
 ## Common effects (character scope)
