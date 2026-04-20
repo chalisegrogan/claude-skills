@@ -24,7 +24,7 @@ This skill captures conventions and correct syntax for the CK3-Mods-For-Achievem
 
 - **CK3 mod folder (macOS):** `~/Documents/Paradox Interactive/Crusader Kings III/mod/`
 - **CK3 game files:** `~/Library/Application Support/Steam/steamapps/common/Crusader Kings III/game/`
-- The outer `<mod_name>.mod` launcher file lives in the CK3 mod folder and is **not tracked in git** — it contains an absolute machine path. Only `descriptor.mod` inside the mod folder is tracked.
+- The outer `<mod_name>.mod` launcher file lives in the CK3 mod folder and is not tracked in git (it contains an absolute machine path). Only `descriptor.mod` inside the mod folder is tracked.
 - Symlink the mod folder into the CK3 mod directory so edits are live immediately.
 
 ## Current mod: `legendary_bloodline` (prefix `lb_`)
@@ -103,11 +103,11 @@ my_decision = {
 ```
 
 Key rules:
-- `picture` requires block syntax: `picture = { reference = "path.dds" }` — plain string form does NOT work
-- Use `desc`, not `title` — the decision name in the UI comes from the localization key matching the decision's ID (e.g. `my_decision:0 "Display Name"`)
+- `picture` requires block syntax: `picture = { reference = "path.dds" }` (plain string form does NOT work)
+- Use `desc`, not `title`. The decision name in the UI comes from the localization key matching the decision's ID (e.g. `my_decision:0 "Display Name"`)
 - `is_shown` hides the decision entirely; `is_valid` shows it greyed-out with a tooltip explaining why it's blocked
-- One-time-use gate: apply a modifier in the effect, then check `NOT = { has_character_modifier = that_modifier }` in `is_shown` — no separate flag needed
-- In debug mode, CK3 forces all decisions visible regardless of `is_shown` — this is normal, not a bug
+- One-time-use gate: apply a modifier in the effect, then check `NOT = { has_character_modifier = that_modifier }` in `is_shown` (no separate flag needed)
+- In debug mode, CK3 forces all decisions visible regardless of `is_shown` -- this is normal, not a bug
 
 ## Common effects (character scope)
 
@@ -118,8 +118,8 @@ Key rules:
 | Traits | `add_trait = <trait_id>` |
 | Gold | `add_gold = 10000` |
 | Legitimacy | `add_legitimacy = 100` |
-| Dynasty renown | `dynasty = { add_dynasty_prestige = 15000 }` — must use dynasty scope |
-| Apply modifier | `add_character_modifier = modifier_name` — no duration = permanent |
+| Dynasty renown | `dynasty = { add_dynasty_prestige = 15000 }` (must use dynasty scope) |
+| Apply modifier | `add_character_modifier = modifier_name` (no duration = permanent) |
 
 ## Common trait IDs
 
@@ -142,7 +142,7 @@ my_modifier = {
 ```
 
 Available character modifier fields: `domain_limit`, `knight_limit`, `vassal_limit`.
-There is **no `duchy_limit` modifier field** — duchy limits require a scripted trigger override (see below).
+There is **no `duchy_limit` modifier field**. Duchy limits require a scripted trigger override (see below).
 
 ## Duchy limit override (`common/scripted_triggers/00_title_triggers.txt`)
 
@@ -158,7 +158,7 @@ has_too_many_held_duchies_trigger = {
 }
 ```
 
-**Important:** This is a full file override — the entire vanilla `00_title_triggers.txt` must be copied and only this trigger modified. The override applies globally to all characters including AI. If Paradox updates the vanilla file, the mod copy will drift and need manual updating.
+**Important:** This is a full file override. The entire vanilla `00_title_triggers.txt` must be copied and only this trigger modified. The override applies globally to all characters including AI. If Paradox updates the vanilla file, the mod copy will drift and need manual updating.
 
 ## Localization (`localization/english/<prefix>_l_english.yml`)
 
@@ -196,8 +196,8 @@ A mod that only uses normal scripted effects, decisions, modifiers, and trigger 
 
 ## Debugging
 
-- **Error log:** `~/Documents/Paradox Interactive/Crusader Kings III/logs/error.log` — check here first when something isn't working
-- In debug mode, all decisions are forced visible regardless of `is_shown` — expected behavior
+- **Error log:** `~/Documents/Paradox Interactive/Crusader Kings III/logs/error.log` -- check here first when something isn't working
+- In debug mode, all decisions are forced visible regardless of `is_shown` (expected behavior)
 
 ## Looking up vanilla effect/trigger names
 
@@ -205,7 +205,7 @@ If unsure whether an effect or trigger exists, check game files at:
 `~/Library/Application Support/Steam/steamapps/common/Crusader Kings III/game/`
 
 Key subdirectories:
-- `common/decisions/` — vanilla decision examples
-- `common/character_modifiers/` — valid modifier fields
-- `common/scripted_triggers/` — vanilla triggers to reference or override
-- `localization/english/` — vanilla localization key patterns
+- `common/decisions/` -- vanilla decision examples
+- `common/character_modifiers/` -- valid modifier fields
+- `common/scripted_triggers/` -- vanilla triggers to reference or override
+- `localization/english/` -- vanilla localization key patterns

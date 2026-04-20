@@ -1,6 +1,6 @@
 # Claude Skills
 
-Personal Claude Code skills — reusable context files that load into Claude when working on specific tasks.
+Personal Claude Code skills: reusable context files that load into Claude when working on specific tasks.
 
 ## What is a skill?
 
@@ -14,10 +14,10 @@ For more on how skills work, see the [Claude Code documentation](https://docs.an
    ```
    ~/.claude/skills/<skill-name>/SKILL.md
    ```
-2. Restart Claude Code — the skill will appear in your available skills list.
+2. Restart Claude Code. The skill will appear in your available skills list.
 
 ## Skills in this repo
 
 | Skill | Description |
 |-------|-------------|
-| [ck3-mod](./ck3-mod/) | CK3 modding assistant — decisions, modifiers, localization, scripted triggers, achievement compatibility |
+| [ck3-mod](./ck3-mod/) | CK3 modding assistant: decisions, modifiers, localization, scripted triggers, achievement compatibility |
