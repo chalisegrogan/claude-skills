@@ -15,3 +15,4 @@ Skills are managed through the Claude Code skills plugin. To install a skill fro
 | Skill | Description |
 |-------|-------------|
 | [ck3-mod](./ck3-mod/) | CK3 modding assistant: decisions, modifiers, localization, scripted triggers, achievement compatibility |
+| [meeting-notes](./meeting-notes/) | Convert raw meeting transcripts into structured notes; supports standups, kickoffs, design reviews, technical discussions, planning, and interview evals |
